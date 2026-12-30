@@ -96,7 +96,16 @@ display: none;
 else {navMenu.style.display = "block";}
   };
 
-  
+  const categoriesBtn = document.getElementById("categoriesBtn");
+  const categoriesList = document.getElementById("categories-list");
+
+  categoriesBtn.onclick = function(){
+    if (categoriesList.style.display === "block")
+      {categoriesList.style.display = "none";
+       categoriesBtn.textContent = "Categories▾";}
+    else {categoriesList.style.display = "block";
+       categoriesBtn.textContent = "Categories▴";}
+  };
   </script>
   </body> 
 </html>
