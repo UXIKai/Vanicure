@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+  <head>
+<title>Vanicure</title>
+<style> 
+h1 {
+text-align: center;
+font-family: 'Playfair Display', serif;
+margin: 10px 0;
+font-size: 67px;
+}
+.menu-btn div {
+  width: 30px;
+  height:3px;
+  background-color:black;
+  margin: 6px 0;
+}
+.menu-btn {
+  position: absolute;
+  top: 20px; 
+  left: 20px;
+  padding: 10px 12px;
+  background-color: white;
+  border-radius: 8px;
+}
+.nav-menu {
+  position:absolute;
+  top: 75px;
+  left: 10px;
+  width: 229px;
+  background-color:white;
+  border: solid #dddddd;
+  border-radius: 8px;
+  padding: 15px 20px;
+  display: none;
+}
+.nav-menu a {
+display: block;
+padding: 10px 0;
+color: black;
+text-decoration: none;
+cursor: pointer;
+}
+.categories-btn {
+width: 100px;
+text-align: left;
+background: none;
+border: none;
+padding:10px 0px;
+font-size: 16px;
+font-weight: bold;
+cursor: pointer;
+}
+.categories-list {
+padding-left: 15px; 
+display: none;
+}
+
+</style>
+  </head>
+  <body>
+    <h1>Vanicure</h1>
+
+
+      <div class="menu-btn" id="menu-Btn">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div> 
+      <div class="nav-menu" id="navMenu">
+<button class="categories-btn" id="categoriesBtn">Categories▾</button>
+<div class="categories-list"id="categories-list">
+<a>Makeup Removers & Oil Cleansers</a>
+<a>Water-Based Cleansers</a> 
+<a>Exfoliators & Peels</a>
+<a>Wash-Off Masks</a>
+<a>Toners & Mists</a>
+<a>Essences</a>
+<a>Serums & Ampoules</a>
+<a>Active & Acid Treatments</a>
+<a>Spot Treatments</a>
+<a>Sheet Masks</a>
+<a>Eye Creams & Gels</a>
+<a>Lip Care</a>
+<a>Moisturizers</a>
+<a>Face Oils</a>
+<a>Sleeping Masks/Occlusives</a>
+<a>Sunscreen (SPF)</a> </div></div>
+ <script>
+  const menuBtn = document.getElementById("menu-Btn");
+  const navMenu = document.getElementById("navMenu");
+  
+  menuBtn.onclick = function(){
+  if (navMenu.style.display === "block")
+     {navMenu.style.display = "none";}
+else {navMenu.style.display = "block";}
+  };
+
+  
+  </script>
+  </body> 
+</html>
